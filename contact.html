@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Mentrivo</title>
+  <meta name="description" content="Get in touch with Mentrivo for mentorship enquiries, mentor onboarding, or any questions." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-name">MENTRIVO</span>
+      <span class="nav-logo-tagline">Learn from those who've lived it</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="mentors.html">Find a Mentor</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="mentors.html" class="btn btn-primary btn-sm">Book a Session</a>
+    </div>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="mentors.html">Find a Mentor</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="mentors.html" class="btn btn-primary">Book a Session</a>
+</div>
+
+<!-- PAGE BANNER -->
+<div class="page-banner">
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,0.6)">Contact</span>
+    </div>
+    <h1>Get in Touch</h1>
+    <p>Have a question, need help choosing a mentor, or want to join as a mentor? We're here.</p>
+  </div>
+</div>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <div>
+          <span class="section-label">Reach Us</span>
+          <h2 class="section-title" style="font-size:1.8rem">We'd Love to Hear from You</h2>
+          <p>Whether you're a professional looking for the right mentor, or a retired expert who wants to join our network — just reach out.</p>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div>
+            <h4>WhatsApp (Fastest Response)</h4>
+            <a href="https://wa.me/919747621184" target="_blank">+91 97476 21184</a>
+            <p style="font-size:0.8rem;margin-top:2px">Tap to open WhatsApp directly</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone Call</h4>
+            <a href="tel:+919747621184">+91 97476 21184</a>
+            <p style="font-size:0.8rem;margin-top:2px">Available 10 AM – 8 PM, Mon–Sat</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:mentrivo@gmail.com">mentrivo@gmail.com</a>
+            <p style="font-size:0.8rem;margin-top:2px">We respond within 24 hours</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Based In</h4>
+            <p style="margin:0;font-size:0.88rem;color:var(--text-light)">Kerala, India<br>Sessions conducted online via video call</p>
+          </div>
+        </div>
+
+        <!-- Become a Mentor CTA -->
+        <div style="background:linear-gradient(135deg,var(--navy),#1a3a6b);border-radius:var(--radius-lg);padding:32px;color:var(--white)">
+          <div style="font-size:2rem;margin-bottom:12px">🎓</div>
+          <h3 style="color:var(--white);margin-bottom:8px;font-size:1.2rem">Are You a Retired Professional?</h3>
+          <p style="color:rgba(255,255,255,0.7);font-size:0.88rem;margin-bottom:20px">Join Mentrivo as a mentor. Share your decades of experience and earn ₹249 per session you conduct.</p>
+          <a href="https://wa.me/919747621184?text=Hi%2C%20I%20am%20interested%20in%20joining%20Mentrivo%20as%20a%20mentor." target="_blank" class="btn btn-primary btn-sm">Become a Mentor →</a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-wrap">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm" class="contact-form" onsubmit="return false">
+          <div class="form-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+            <div class="form-group">
+              <label class="form-label">Your Name *</label>
+              <input class="form-input" type="text" name="name" placeholder="Full name" required style="width:100%" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input class="form-input" type="email" name="email" placeholder="you@email.com" required style="width:100%" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input class="form-input" type="tel" name="phone" placeholder="+91 98765 43210" style="width:100%" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">I am a...</label>
+              <select class="form-select" name="type" style="width:100%">
+                <option value="">Select</option>
+                <option value="Working Professional – Looking for a Mentor">Working professional – looking for a mentor</option>
+                <option value="Retired Professional – Want to become a Mentor">Retired professional – want to become a mentor</option>
+                <option value="Student or Fresher">Student or fresher</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group" style="grid-column:span 2">
+              <label class="form-label">Subject *</label>
+              <input class="form-input" type="text" name="subject" placeholder="What is this about?" required style="width:100%" />
+            </div>
+            <div class="form-group" style="grid-column:span 2">
+              <label class="form-label">Your Message *</label>
+              <textarea class="form-textarea" name="message" placeholder="Tell us how we can help you..." rows="5" required style="width:100%"></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">
+            Send Message via WhatsApp →
+          </button>
+          <p style="font-size:0.78rem;color:var(--grey-500);text-align:center;margin-top:12px">Your message will be sent via WhatsApp for fastest response.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ STRIP -->
+<section style="background:var(--white);padding:80px 0">
+  <div class="container" style="text-align:center">
+    <span class="section-label">Quick Answers</span>
+    <h2 class="section-title" style="margin-bottom:40px">Frequently Asked Questions</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;text-align:left">
+      <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:24px;border:1px solid var(--grey-300)">
+        <h4 style="margin-bottom:8px;font-size:0.95rem">How does a session work?</h4>
+        <p style="font-size:0.85rem">You book a 60-minute one-on-one video call with your chosen mentor. After your payment is confirmed, we send you a session link via WhatsApp and email.</p>
+      </div>
+      <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:24px;border:1px solid var(--grey-300)">
+        <h4 style="margin-bottom:8px;font-size:0.95rem">What is the session fee?</h4>
+        <p style="font-size:0.85rem">Each session is priced at ₹299. Of this, ₹249 goes directly to the mentor and ₹50 is retained as the platform fee.</p>
+      </div>
+      <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:24px;border:1px solid var(--grey-300)">
+        <h4 style="margin-bottom:8px;font-size:0.95rem">How do I pay?</h4>
+        <p style="font-size:0.85rem">You pay via UPI (Google Pay, PhonePe, Paytm, or any UPI app) to advaithabhilash616@okicici. Once payment is received, booking is confirmed.</p>
+      </div>
+      <div style="background:var(--grey-100);border-radius:var(--radius-md);padding:24px;border:1px solid var(--grey-300)">
+        <h4 style="margin-bottom:8px;font-size:0.95rem">Can I become a mentor?</h4>
+        <p style="font-size:0.85rem">Absolutely. If you are a retired professional with 20+ years of experience, message us on WhatsApp or fill the contact form above.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Mentrivo</div>
+        <div class="footer-brand-tagline">Learn from those who've lived it</div>
+        <p class="footer-desc">A Skill Inheritance Programme connecting working professionals with retired industry veterans.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="mentors.html">Find a Mentor</a></li>
+          <li><a href="about.html">Become a Mentor</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Industries</h5>
+        <ul>
+          <li><a href="mentors.html?filter=banking">Banking</a></li>
+          <li><a href="mentors.html?filter=engineering">Engineering</a></li>
+          <li><a href="mentors.html?filter=hotel">Hotel Management</a></li>
+          <li><a href="mentors.html?filter=business">Business Management</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Mentrivo. All rights reserved.</span>
+      <span class="footer-founder">Founded by <span>Advaith Abhilash</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CONTACT -->
+<div class="float-contact">
+  <div class="float-options">
+    <div class="float-confused">Confused which mentor to choose?</div>
+    <a href="https://wa.me/919747621184" target="_blank" class="float-option whatsapp">
+      <div class="float-option-icon">💬</div>
+      <span class="float-label">Chat on WhatsApp</span>
+    </a>
+    <a href="tel:+919747621184" class="float-option call">
+      <div class="float-option-icon">📞</div>
+      <span class="float-label">Call Us</span>
+    </a>
+  </div>
+  <button class="float-toggle" aria-label="Get help">💬</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
